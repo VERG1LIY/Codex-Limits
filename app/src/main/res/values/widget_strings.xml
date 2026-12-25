@@ -1,0 +1,8 @@
+<resources>
+    <string name="compact_widget_name">Лимиты Codex · Кольца</string>
+    <string name="compact_description">Внешнее кольцо — 5 часов, внутреннее — неделя. Нажмите для обновления.</string>
+    <string name="widget_hour_short">5 ч</string>
+    <string name="widget_week_short">7 д</string>
+    <string name="widget_refresh_hint">Нажмите, чтобы обновить</string>
+    <string name="widget_title_short">Codex</string>
+</resources>

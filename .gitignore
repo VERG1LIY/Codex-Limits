@@ -1,0 +1,6 @@
+.gradle/
+.local/
+**/build/
+local.properties
+outputs/
+app/src/main/java/io/github/verg1liy/codexlimits/README.md.java

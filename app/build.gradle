@@ -1,0 +1,30 @@
+plugins {
+    id 'com.android.application' version '8.7.3'
+}
+
+android {
+    namespace 'io.github.verg1liy.codexlimits'
+    compileSdk 35
+    compileSdkExtension 15
+
+    defaultConfig {
+        applicationId 'io.github.verg1liy.codexlimits'
+        minSdk 26
+        targetSdk 35
+        versionCode 2
+        versionName '0.2.0'
+        testInstrumentationRunner 'io.github.verg1liy.codexlimits.WidgetChecks'
+    }
+
+    buildTypes {
+        release {
+            // Local upgrade of the prototype, using its original signing identity.
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

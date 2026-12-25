@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Лимиты Codex</string>
+    <string name="widget_description">Остаток на 5 часов и неделю, время сброса и обновления.</string>
+    <string name="five_hours">5 часов</string>
+    <string name="week">Неделя</string>
+    <string name="unavailable_value">—</string>
+    <string name="reset_at">Сброс %1$s</string>
+    <string name="reset_unknown">Сброс —</string>
+    <string name="updated_never">Обновлено —</string>
+    <string name="updated_at">Обновлено %1$s</string>
+    <string name="status_disconnected">Аккаунт не подключён</string>
+    <string name="refresh">Обновить лимиты</string>
+    <string name="open_dashboard">Открыть лимиты в Codex</string>
+    <string name="dashboard_error">Не удалось открыть браузер.</string>
+    <string name="pin_widget">Добавить на главный экран · 4×2</string>
+    <string name="requesting_code">Запрашиваем код у OpenAI…</string>
+    <string name="pin_manually">Если кнопка не сработала, удерживайте пустое место на рабочем столе → Виджеты → Лимиты Codex. Перетащите выбранный вариант рядом со значками. Удерживайте виджет и тяните за края, чтобы изменить размер.</string>
+</resources>
